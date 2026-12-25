@@ -29,5 +29,8 @@
   },
   "devDependencies": {
     "eslint": "^9.22.0"
+  },
+  "overrides": {
+    "parse5": "8.1.1"
   }
 }
